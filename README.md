@@ -26,3 +26,5 @@ The final portfolio will be uploaded after completing the design and content upd
 ### Connect
 - LinkedIn: https://linkedin.com/in/vimalravikumar
 - GitHub: https://github.com/Vimal-Ravikumar
+
+Portfolio deployment update.
